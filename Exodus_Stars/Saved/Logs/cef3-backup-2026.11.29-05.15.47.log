@@ -1,0 +1,83 @@
+[13704:7148:1128/175605.073:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[13704:7148:1128/175605.413:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[13704:11736:1128/175618.193:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13704:11736:1128/175618.196:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13704:11736:1128/175618.207:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13704:11736:1128/175618.209:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13704:13208:1128/175619.245:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[13704:13208:1128/175619.249:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18512:13604:1128/175621.638:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-6B721B73A4F2AC69ED219C74D44F3799 will be ignored
+[17248:15220:1128/175625.043:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17248:15280:1128/175625.510:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17248:15280:1128/175625.510:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17248:15280:1128/175625.519:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[8276:20672:1128/175627.636:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[8276:20672:1128/175627.636:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[8276:20672:1128/175627.636:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[8276:20672:1128/175627.663:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[8276:20672:1128/175627.663:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[8276:20672:1128/175627.663:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[17248:15280:1128/175627.664:WARNING:stun_port.cc(442)] Port[15f5c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.664:WARNING:stun_port.cc(442)] Port[15f6400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.664:WARNING:stun_port.cc(442)] Port[15f6c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[8276:20672:1128/175627.664:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[8276:20672:1128/175627.664:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[8276:20672:1128/175627.664:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[8276:20672:1128/175627.664:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[8276:20672:1128/175627.664:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[8276:20672:1128/175627.664:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[17248:15280:1128/175627.670:WARNING:stun_port.cc(442)] Port[15f5c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.675:WARNING:stun_port.cc(442)] Port[15f6400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.675:WARNING:stun_port.cc(442)] Port[15f6c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.675:WARNING:stun_port.cc(442)] Port[15f5c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.675:WARNING:stun_port.cc(442)] Port[15f6400:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[17248:15280:1128/175627.675:WARNING:stun_port.cc(442)] Port[15f6c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13704:18664:1128/175628.278:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[13704:7148:1128/175629.257:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[13704:7148:1128/175629.257:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[13704:7148:1128/175629.258:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[13704:7148:1128/175629.258:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[13704:18664:1128/175629.265:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[21044:3820:1128/175631.251:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:9228:1128/175631.418:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:9228:1128/175631.418:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:9228:1128/175631.418:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[8276:20672:1128/175631.939:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[8276:20672:1128/175631.939:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[8276:20672:1128/175631.939:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[8276:20672:1128/175631.939:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[8276:20672:1128/175631.940:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[8276:20672:1128/175631.940:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[8276:20672:1128/175631.940:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[8276:20672:1128/175631.940:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[8276:20672:1128/175631.940:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[8276:20672:1128/175631.941:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[8276:20672:1128/175631.941:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[8276:20672:1128/175631.941:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[21044:9228:1128/175631.957:WARNING:stun_port.cc(442)] Port[1b05000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.960:WARNING:stun_port.cc(442)] Port[1b05800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.960:WARNING:stun_port.cc(442)] Port[1b06000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.961:WARNING:stun_port.cc(442)] Port[1b05000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.961:WARNING:stun_port.cc(442)] Port[1b05800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.961:WARNING:stun_port.cc(442)] Port[1b06000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.961:WARNING:stun_port.cc(442)] Port[1b05000:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.961:WARNING:stun_port.cc(442)] Port[1b05800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:9228:1128/175631.961:WARNING:stun_port.cc(442)] Port[1b06000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[21044:3820:1128/175639.259:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:3820:1128/175639.318:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:9228:1128/175639.328:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:9228:1128/175639.328:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[21044:9228:1128/175639.329:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12232:18024:1128/175849.947:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[12232:18024:1128/175849.947:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[13704:7148:1128/221529.903:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/232658.716:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234546.213:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234641.574:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234728.256:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234733.256:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234738.257:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234743.257:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1128/234748.257:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1129/000142.223:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[13704:7148:1129/001547.660:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
