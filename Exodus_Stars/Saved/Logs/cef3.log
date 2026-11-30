@@ -1,100 +1,14 @@
-[16848:21236:1125/001120.285:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[16848:21236:1125/001121.331:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[16848:23604:1125/001158.839:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[16848:23604:1125/001158.841:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[16848:23604:1125/001158.851:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[16848:23604:1125/001158.853:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[16848:16688:1125/001203.196:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[16848:16688:1125/001203.198:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[13052:18060:1125/001206.452:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-5F6A0177E417BCDE52D087F0A4183EAA will be ignored
-[23052:18168:1125/001211.139:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[23052:9132:1125/001211.525:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[23052:9132:1125/001211.528:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[23052:9132:1125/001211.536:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[10504:26160:1125/001213.579:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001213.579:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001213.579:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001213.587:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[23052:9132:1125/001214.049:WARNING:stun_port.cc(442)] Port[ac9c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.049:WARNING:stun_port.cc(442)] Port[aca800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.049:WARNING:stun_port.cc(442)] Port[1150c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.049:WARNING:stun_port.cc(442)] Port[ac9c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.050:WARNING:stun_port.cc(442)] Port[aca800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.050:WARNING:stun_port.cc(442)] Port[1150c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.050:WARNING:stun_port.cc(442)] Port[ac9c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.050:WARNING:stun_port.cc(442)] Port[aca800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[23052:9132:1125/001214.050:WARNING:stun_port.cc(442)] Port[1150c00:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[16848:13024:1125/001214.208:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
-[16848:13024:1125/001214.859:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[16848:21236:1125/001214.868:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[16848:21236:1125/001214.868:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[16848:21236:1125/001214.868:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[16848:21236:1125/001214.868:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
-[5124:22180:1125/001217.855:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:3860:1125/001218.025:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:3860:1125/001218.025:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:3860:1125/001218.026:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[10504:26160:1125/001218.528:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001218.528:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001218.530:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001218.532:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001218.534:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[188f800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[188fc00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[1d60800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[188f800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[188fc00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[1d60800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[188f800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[188fc00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001218.537:WARNING:stun_port.cc(442)] Port[1d60800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[16848:8012:1125/001230.247:ERROR:sandbox_directory_database.cc(915)] SandboxDirectoryDatabase failed at: Init@storage\browser\file_system\sandbox_directory_database.cc:715 with error: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[16848:8012:1125/001230.318:WARNING:sandbox_directory_database.cc(727)] Corrupted SandboxDirectoryDatabase detected. Attempting to repair.
-[5124:22180:1125/001234.039:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:22180:1125/001234.081:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:3860:1125/001234.152:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:3860:1125/001234.152:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5124:3860:1125/001234.167:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[10504:26160:1125/001234.324:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001234.324:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001234.324:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
-[10504:26160:1125/001234.332:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001234.332:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001234.332:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
-[10504:26160:1125/001234.332:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001234.332:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001234.332:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
-[10504:26160:1125/001234.336:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001234.341:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[10504:26160:1125/001234.341:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[3ffb800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[3ffbc00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[43e0800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[3ffb800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[3ffbc00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[43e0800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[3ffb800:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.409:WARNING:stun_port.cc(442)] Port[3ffbc00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[5124:3860:1125/001234.410:WARNING:stun_port.cc(442)] Port[43e0800:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
-[14272:14288:1125/001441.707:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[14272:14288:1125/001441.707:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[16848:21236:1125/002851.142:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[16848:21236:1125/002856.329:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[16848:21236:1125/002901.331:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[16848:21236:1125/002916.361:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[16848:21236:1125/022735.253:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[18400:9844:1130/101722.290:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18400:9844:1130/101722.305:ERROR:os_crypt_win.cc(100)] Failed to decrypt: Clave no válida para utilizar en el estado especificado. (0x8009000B)
+[18400:9844:1130/101722.363:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18400:4088:1130/101725.888:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18400:4088:1130/101725.894:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18400:4088:1130/101725.898:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18400:4088:1130/101725.902:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26588:24924:1130/101726.332:ERROR:backend_impl.cc(989)] Critical error found -8
+[18400:23228:1130/101726.350:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18400:23228:1130/101726.362:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[26588:24924:1130/101726.547:WARNING:storage_block-inl.h(138)] Failed data load.
+[26588:24924:1130/101726.547:WARNING:storage_block-inl.h(138)] Failed data load.
+[26588:24924:1130/101726.548:ERROR:entry_impl.cc(955)] Failed to save user data
+[28452:5800:1130/101727.152:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-69A6DC916B4BF7564090D53F40711C6E will be ignored
