@@ -1,2 +1,3 @@
-2026/11/30-10:32:58.283 6520 Creating DB C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613_1\Default\Sync Data\LevelDB since it was missing.
-2026/11/30-10:32:58.367 6520 Reusing MANIFEST C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613_1\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/11/30-14:15:42.680 6e64 Reusing MANIFEST C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613_1\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/11/30-14:15:42.682 6e64 Recovering log #3
+2026/11/30-14:15:42.682 6e64 Reusing old log C:\Users\Alumno\Documents\GitHub\Exo_Stars\Exodus_Stars\Saved\webcache_6613_1\Default\Sync Data\LevelDB/000003.log 
