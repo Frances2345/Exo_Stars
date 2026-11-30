@@ -1,0 +1,25 @@
+[6492:13836:1129/122445.569:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[6492:13836:1129/122446.171:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[6492:12244:1129/122502.078:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6492:12244:1129/122502.080:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6492:12244:1129/122502.082:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6492:12244:1129/122502.084:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6492:16048:1129/122504.084:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[6492:16048:1129/122504.086:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[19996:22392:1129/122507.426:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-1B45C8AE785AE89A97ED1D6EFCD18C35 will be ignored
+[6492:13836:1129/124052.785:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/124102.721:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/124451.260:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/124512.531:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/124523.049:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/131856.874:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/132130.043:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/132145.212:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/132150.255:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/132250.877:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:13836:1129/134753.441:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[6492:20556:1129/145623.599:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[364:4092:1129/145623.599:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[6492:13836:1129/145635.967:ERROR:device_event_log_impl.cc(196)] [14:56:34.921] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[6492:752:1129/151329.545:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[6492:13836:1129/160203.515:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
