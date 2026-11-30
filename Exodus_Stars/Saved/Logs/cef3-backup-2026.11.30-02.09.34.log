@@ -1,0 +1,29 @@
+[17844:17712:1129/180535.252:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[17844:17712:1129/180535.684:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[17844:17428:1129/180549.621:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[17844:15644:1129/180549.624:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[17844:15644:1129/180549.631:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[17844:6856:1129/180549.634:WARNING:leveldb_database.cc(141)] Unable to open E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: E:\Trabajos\Github\Exo_Stars\Exodus_Stars\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[17844:15644:1129/180551.588:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[17844:15644:1129/180551.590:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5944:14888:1129/180554.684:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C1387C223507AEA0D16FA3C2D0E8159E will be ignored
+[17844:776:1129/180606.972:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:776:1129/183154.001:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:776:1129/183216.478:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:776:1129/184353.928:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:776:1129/185154.211:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:17712:1129/190807.718:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190811.733:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190816.930:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190821.931:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190826.951:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190831.954:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190836.954:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190841.962:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/190846.975:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:776:1129/191354.723:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:776:1129/194356.915:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[17844:17712:1129/194553.247:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/201105.524:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:17712:1129/205732.233:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[17844:776:1129/210934.439:ERROR:cast_crl.cc(443)] CRL - Verification failed.
